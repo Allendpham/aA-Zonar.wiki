@@ -1,0 +1,31 @@
+# Zonar
+![image]()
+
+
+***
+### A Discord Clone
+
+Zonar is a full stack application that is inspired by Discord. It can be used to socially connect with others via instant messaging or voice! Explore the live link here [live link]()!
+
+***
+
+[API DOCUMENTATION]()
+
+Documentation of the API routes used to make requests to the database.
+
+***
+[DATABASE SCHEMA]()
+
+SQLite3 database schema.
+
+***
+[FEATURE LIST]()
+
+List of the functional features of the app. 
+
+***
+[REDUX STORE SHAPE]()
+
+Pseudo code that illustrates the state of the Redux store for the two features that will be implemented. 
+
+
