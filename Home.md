@@ -14,7 +14,7 @@ Zonar is a full stack application that is inspired by Discord. It can be used to
 Documentation of the API routes used to make requests to the database.
 
 ***
-[DATABASE SCHEMA]()
+[DATABASE SCHEMA](https://github.com/Allendpham/aA-Zonar/wiki/Database-Schema)
 
 SQLite3 database schema.
 
