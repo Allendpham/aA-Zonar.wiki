@@ -24,6 +24,11 @@ SQLite3 database schema.
 List of the functional features of the app. 
 
 ***
+[USER STORIES]()
+
+Documentation of the user stories of this application
+
+***
 [REDUX STORE SHAPE]()
 
 Pseudo code that illustrates the state of the Redux store for the two features that will be implemented. 
