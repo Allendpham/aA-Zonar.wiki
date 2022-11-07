@@ -19,7 +19,7 @@ Documentation of the API routes used to make requests to the database.
 SQLite3 database schema.
 
 ***
-[FEATURE LIST]()
+[FEATURE LIST](https://github.com/Allendpham/aA-Zonar/wiki/Feature-List)
 
 List of the functional features of the app. 
 
