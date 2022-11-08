@@ -1,11 +1,11 @@
 # API routes
-##`/session`
+## `/session`
 * A registered user may log in with valid credentials or logout
    * `GET /session`
    * `POST /session`
    * `DELETE /session`
 
-##`/users`
+## `/users`
 * A user can create an account.
    * `POST /users`
 * A logged in user can view a user profile
