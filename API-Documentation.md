@@ -28,14 +28,16 @@ This page displays all of the servers and direct messages that the logged in use
 ## /servers/:serverId
 
 This page displays the specified server and its channels.
-* `GET /server/:serverId
+* `GET /server/:serverId`
 
 ## /servers/:serverId/channels/:channelId
 
 This page displays a text channel within a specific server
 
-* `GET /server/:serverId/channels/:channelId
+* `GET /server/:serverId/channels/:channelId`
 
 ## /@me/:private_chatid
 
 This page displays the details and messages for a specific private chat.
+
+* `GET /@me/:private_chatId`
