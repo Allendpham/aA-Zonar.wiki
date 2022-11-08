@@ -16,7 +16,7 @@
    * `UPDATE /users/:userID`
 
 
-## /servers/
+## `/servers/`
 
 * Allows a user to view all servers or a specific server they are a member of
    * `GET /servers`
@@ -77,9 +77,9 @@
 * Allow a user to post messages in a channel
    * `POST /private_chat/:chatlId/messages`
 
-## /
 
-##`/channel_messages/`
+
+## `/channel_messages/`
 
 * Allow a user to delete a specific message they created or in a server they are an admin of
    * `DELETE /channel_messages/:channel_message_id`
@@ -87,7 +87,7 @@
 * Allow a user to edit a specific message they created
    * `UPDATE /channel_messages/:channel_message_id`
 
-##`/private_chat_messages/`
+## `/private_chat_messages/`
 
 * Allow a user to delete a specific message they created in a private chat
    * `DELETE /private_chat_messages/:channel_message_id`
