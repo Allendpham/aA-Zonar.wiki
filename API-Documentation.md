@@ -18,6 +18,6 @@ This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
 
-## `/@me
+## /@me
 
 This page displays all of the servers that the logged in user is a member of.  
