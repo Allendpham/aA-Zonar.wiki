@@ -31,7 +31,7 @@
 * Allow a user to update information about a server they own
    * `UPDATE /servers/:serverId`
 
-## `servers/:serverId/channels/
+## `servers/:serverId/channels/`
 
 * Allow a user to view all text channels belonging to a specific server
    * `GET /servers/:serverId/channels
