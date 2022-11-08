@@ -31,12 +31,8 @@
 * Allow a user to update information about a server they own
    * `UPDATE /servers/:serverId`
 
-## `servers/:serverId/channels/`
-
 * Allow a user to view all text channels belonging to a specific server
    * `GET /servers/:serverId/channels`
-
-## `/servers/:serverId/channels/:channelId`
 
 * Allow a user to create a channel on a server they are an admin of
    * `POST /servers/:serverID/channels`
