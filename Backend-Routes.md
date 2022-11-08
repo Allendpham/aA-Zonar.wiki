@@ -34,7 +34,7 @@
 ## `servers/:serverId/channels/`
 
 * Allow a user to view all text channels belonging to a specific server
-   * `GET /servers/:serverId/channels
+   * `GET /servers/:serverId/channels`
 
 ## `/servers/:serverId/channels/:channelId`
 
@@ -52,12 +52,45 @@
 * Allow a user to delete a specific channel on a server they are an admin of
    * `DELETE /channels/:channelId`
 
-## `/messages`
+* Allow a user to view all messages in a channel
+   * `GET /channels/:channelId/messages`
 
-* Allow a user to get o
+* Allow a user to post messages in a channel
+   * `POST /channels/:channelId/messages`
 
-## /@me/:private_chatid
+## `/private_chat`
+* Allow a user to view a list of all chats they are a part of
+   * `GET /private_chat/current
 
-This page displays the details and messages for a specific private chat.
+* Allow a user to view the details of a specific chat
+   * `GET /private_chat/:chatId`
 
-* `GET /@me/:private_chatId`
+* Allow a user to update details of a specific chat they are a part of
+   * `UPDATE /private_chat/:chatlId`
+
+* Allow a user to leave a specific chat
+   * `DELETE /private_chat/:chatlId`
+
+* Allow a user to view all messages in a channel
+   * `GET /private_chat/:chatlId/messages`
+
+* Allow a user to post messages in a channel
+   * `POST /private_chat/:chatlId/messages`
+
+## /
+
+##`/channel_messages/`
+
+* Allow a user to delete a specific message they created or in a server they are an admin of
+   * `DELETE /channel_messages/:channel_message_id`
+
+* Allow a user to edit a specific message they created
+   * `UPDATE /channel_messages/:channel_message_id`
+
+##`/private_chat_messages/`
+
+* Allow a user to delete a specific message they created in a private chat
+   * `DELETE /private_chat_messages/:channel_message_id`
+
+* Allow a user to edit a specific message they created in a private chat
+   * `UPDATE /private_chat_messages/:channel_message_id`
