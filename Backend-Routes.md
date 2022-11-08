@@ -34,13 +34,27 @@
 ## `servers/:serverId/channels/
 
 * Allow a user to view all text channels belonging to a specific server
-   * `GET /servers/:serverId/
+   * `GET /servers/:serverId/channels
 
-## /servers/:serverId/channels/:channelId
+## `/servers/:serverId/channels/:channelId`
 
-This page displays a text channel within a specific server
+* Allow a user to create a channel on a server they are an admin of
+   * `POST /servers/:serverID/channels`
 
-* `GET /server/:serverId/channels/:channelId`
+## `/channels`
+
+* Allow a user to view the details of a specific channel
+   * `GET /channels/:channelId`
+
+* Allow a user to update details of a specific channel on a server they are an admin of
+   * `UPDATE /channels/:channelId`
+
+* Allow a user to delete a specific channel on a server they are an admin of
+   * `DELETE /channels/:channelId`
+
+## `/messages`
+
+* Allow a user to get o
 
 ## /@me/:private_chatid
 
