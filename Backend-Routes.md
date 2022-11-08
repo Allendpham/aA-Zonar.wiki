@@ -1,18 +1,40 @@
 # API routes
 ##`/session`
-* A registered user may log in with valid credentials
-   * `POST /session/login`
+* A registered user may log in with valid credentials or logout
+   * `GET /session`
+   * `POST /session`
+   * `DELETE /session`
 
-## `/signup`
+##`/users`
+* A user can create an account.
+   * `POST /users`
+* A logged in user can view a user profile
+   * `GET /users/:userId`
+* A logged in user can delete their account
+   * `DELETE /users/:userId`
+* A logged in user can update their account
+   * `UPDATE /users/:userID`
 
-### Sign up page
 
-* `POST /register`
+## /servers/
 
-## /servers/:serverId
+* Allows a user to view all servers or a specific server they are a member of
+   * `GET /servers`
+   * `GET /servers/:severId`
 
-This page displays the specified server and its channels.
-* `GET /server/:serverId`
+* Allows a user to create a server
+   * `POST /servers`
+
+* Allow a user to delete a server they own
+   * `DELETE /servers/:serverId`
+
+* Allow a user to update information about a server they own
+   * `UPDATE /servers/:serverId`
+
+## `servers/:serverId/channels/
+
+* Allow a user to view all text channels belonging to a specific server
+   * `GET /servers/:serverId/
 
 ## /servers/:serverId/channels/:channelId
 
