@@ -9,7 +9,7 @@ Zonar is a full stack application that is inspired by Discord. It can be used to
 
 ***
 
-[Frontend Routes](https://github.com/Allendpham/aA-Zonar/wiki/API-Documentation)
+[FRONTEND ROUTES](https://github.com/Allendpham/aA-Zonar/wiki/API-Documentation)
 
 Documentation of the API routes used to make requests to the database.
 
