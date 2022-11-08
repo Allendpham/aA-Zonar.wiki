@@ -20,4 +20,6 @@ This page displays a signup form.
 
 ## /@me
 
-This page displays all of the servers that the logged in user is a member of.  
+This page displays all of the servers and direct messages that the logged in user is a member of.
+
+* `GET /@me`    
