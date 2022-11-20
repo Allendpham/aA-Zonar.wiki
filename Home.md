@@ -5,7 +5,7 @@
 ***
 ### A Discord Clone
 
-Zonar is a full stack application that is inspired by Discord. It can be used to socially connect with others via instant messaging or voice! Explore the live link here [live link]()!
+Zonar is a full stack application that is inspired by Discord. It can be used to socially connect with others via instant messaging or voice! Explore the live link here [live link](https://aa-zonar.onrender.com/)!
 
 ***
 
